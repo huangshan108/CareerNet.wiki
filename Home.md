@@ -1,7 +1,6 @@
 #Welcome to the CareerNet wiki!
 
 [Readme](https://github.com/huangshan108/CareerNet/blob/master/README.md)
-
 [Mockups](https://github.com/huangshan108/CareerNet/tree/master/Mockups)
 
 ##Overview
