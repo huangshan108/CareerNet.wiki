@@ -20,9 +20,9 @@ Companies:
 Staffs:
 * Account managers - view whole picture at high level or in detail
 * Counselors/Advisors
-* * schedule appointments / advise students
-* * help students prepare for interviews, review resumes, hold workshops
-* * learn about student offers
+  * schedule appointments / advise students
+  * help students prepare for interviews, review resumes, hold workshops
+  * learn about student offers
 * (potentially) Faculty - letter of recommendations
 
 **Generate reports that help different parties to easily learn about info they are interested in**
@@ -38,4 +38,4 @@ Staffs:
 * They should have different access rights
 * Combine with two applications
 * Get admission data: where they came from, and how much they will be making
-* * e.g. Undergrads w/ EE background v.s. people don't have those background
+  * e.g. Undergrads w/ EE background v.s. people don't have those background
