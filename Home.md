@@ -1,9 +1,21 @@
-Welcome to the CareerNet wiki!
+#Welcome to the CareerNet wiki!
 
 [Readme](https://github.com/huangshan108/CareerNet/blob/master/README.md)
 
+##Overview
 
-New CareerNet
+Build a career management system to 
+1. Help Haas know better about students’ career paths 
+2. Help students find jobs 
+3. Provide companies opportunities to reach more potential candidates.
+
+Here are a few items that Haas is particularly interested in:
+* How change of major would affect students' career paths
+* How participating in events held by Haas could help students
+* The correlation between student background and their offers
+* How many return offers were extended
+
+##Functionalities
 
 **Connects students with companies and staffs**
 Students:
