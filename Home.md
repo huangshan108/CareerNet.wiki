@@ -5,7 +5,8 @@
 
 ##Overview
 
-Build a career management system to 
+Build a career management system to:
+
 1. Help Haas know better about students’ career paths 
 2. Help students find jobs 
 3. Provide companies opportunities to reach more potential candidates.
