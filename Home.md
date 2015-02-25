@@ -20,6 +20,7 @@ Here are a few items that Haas is particularly interested in:
 ##Functionalities
 
 **Connects students with companies and staffs**
+
 Students:
 * Can apply for jobs
 * Can submit their resumes, apply online
