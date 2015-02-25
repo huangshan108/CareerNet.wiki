@@ -25,7 +25,7 @@ Staffs:
 * * learn about student offers
 * (potentially) Faculty - letter of recommendations
 
-**Generate reports that help different parties to easily learn about info they are interested in
+**Generate reports that help different parties to easily learn about info they are interested in**
 * Integrate with QlikView to have some business intelligence report
 * Not only what offers are, but also what helped them get the offer
 * Should be able to track how frequently student sign up for workshops
@@ -34,7 +34,7 @@ Staffs:
 * Made the report interactive
 * Report should be accessible for both students and also staffs, with different permission
 
-**Settings
+**Settings**
 * They should have different access rights
 * Combine with two applications
 * Get admission data: where they came from, and how much they will be making
