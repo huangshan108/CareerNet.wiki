@@ -27,12 +27,14 @@ Students:
 * Can sign up for workshops / events
 * Can view events
 * Can report offers (company name / salaries / bonases)
+
 Companies:
 * Can post jobs, opportunities, worships, etc.
 * Can select candidates to interview with
 * Can schedule interviews, track the whole application process
 * Can interact with staffs
-Staffs:
+
+Staff:
 * Account managers - view whole picture at high level or in detail
 * Counselors/Advisors
   * schedule appointments / advise students
