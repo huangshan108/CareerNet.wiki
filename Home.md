@@ -20,17 +20,17 @@ Here are a few items that Haas is particularly interested in:
 
 ##Functionalities
 
-**Connects students with companies and staffs**
+**Connects students with companies and staff**
 
 Students:
 * Can apply for jobs
-* Can submit their resumes, apply online
+* Can submit their resumes
 * Can sign up for workshops / events
 * Can view events
-* Can report offers (company name / salaries / bonases)
+* Can report offers (company name / salaries / bonuses)
 
 Companies:
-* Can post jobs, opportunities, worships, etc.
+* Can post jobs, opportunities, workshops, etc.
 * Can select candidates to interview with
 * Can schedule interviews, track the whole application process
 * Can interact with staffs
@@ -41,7 +41,7 @@ Staff:
   * schedule appointments / advise students
   * help students prepare for interviews, review resumes, hold workshops
   * learn about student offers
-* (potentially) Faculty - letter of recommendations
+* (potentially) Faculty - letters of recommendation
 
 **Generate reports that help different parties to easily learn about info they are interested in**
 * Integrate with QlikView to have some business intelligence report
